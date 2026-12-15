@@ -55,7 +55,7 @@ final _formatPatterns = {
 /// * [severity] - Search filter: only CVEs with this headline severity
 /// * [year] - Search filter: only CVEs with this id year or published in this year [min: 1999, max: 2100]
 /// * [exploited] - Search filter: only CVEs in the CISA Known Exploited Vulnerabilities catalog
-/// * [limit] - Search results per page, 1-25 (10 when omitted) [min: 1, max: 25]
+/// * [limit] - Search results per page, 1-25 (10 when omitted); free plans get up to 5 [min: 1, max: 25]
 /// * [page] - Search page number, starting at 1 [min: 1, max: 10000]
 class CvelookupClient {
   final String apiKey;
