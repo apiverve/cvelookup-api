@@ -47,7 +47,7 @@ namespace APIVerve.API.CVELookup
         public bool? Exploited { get; set; }
 
         /// <summary>
-        /// Search results per page, 1-25 (10 when omitted)
+        /// Search results per page, 1-25 (10 when omitted); free plans get up to 5
         /// </summary>
         [JsonProperty("limit")]
         public int? Limit { get; set; }
