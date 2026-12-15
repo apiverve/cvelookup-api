@@ -18,7 +18,7 @@ def call_cvelookup_api():
     """
     try:
         # Query parameters
-        params &#x3D; {&#x27;cve&#x27;: &#x27;CVE-2021-44228&#x27;, &#x27;product&#x27;: &#x27;log4j&#x27;, &#x27;vendor&#x27;: &#x27;apache&#x27;, &#x27;severity&#x27;: &#x27;critical&#x27;, &#x27;year&#x27;: 2024, &#x27;limit&#x27;: 10, &#x27;page&#x27;: 1}
+        params &#x3D; {&#x27;cve&#x27;: &#x27;CVE-2021-44228&#x27;, &#x27;product&#x27;: &#x27;log4j&#x27;, &#x27;vendor&#x27;: &#x27;apache&#x27;, &#x27;severity&#x27;: &#x27;critical&#x27;, &#x27;year&#x27;: 2024, &#x27;limit&#x27;: 10}
 
         headers = {
             'x-api-key': API_KEY

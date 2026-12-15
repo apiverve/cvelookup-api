@@ -7,8 +7,8 @@ info:
     exploited (CISA KEV). Search by product or vendor, filtered by severity or
     year. Paid plans add every CVSS vector (4.0, 3.1, 3.0, 2.0), affected
     products with version ranges, references, KEV due dates and ransomware use,
-    and the EPSS exploit probability. Data is refreshed weekly, so a CVE can be
-    up to a week behind NVD.
+    and the EPSS exploit probability. Data is refreshed daily, so a CVE can be
+    up to a day behind NVD.
   termsOfService: https://apiverve.com/terms/
   contact:
     name: APIVerve Support
@@ -82,7 +82,9 @@ paths:
           schema:
             type: integer
           required: false
-          description: Search results per page, 1-25 (10 when omitted)
+          description: >-
+            Search results per page, 1-25 (10 when omitted); free plans get up
+            to 5
           example: 10
         - name: page
           in: query

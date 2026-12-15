@@ -20,8 +20,7 @@ async function callCVELookupAPI() {
             vendor: &#x27;apache&#x27;,
             severity: &#x27;critical&#x27;,
             year: 2024,
-            limit: 10,
-            page: 1
+            limit: 10
         });
 
     const response = await fetch(`${API_URL}?${params}`, {

@@ -20,7 +20,6 @@ public class BasicExample {
         parameters.put(&quot;severity&quot;, &quot;critical&quot;);
         parameters.put(&quot;year&quot;, 2024);
         parameters.put(&quot;limit&quot;, 10);
-        parameters.put(&quot;page&quot;, 1);
 
             // Execute the API request
             APIResponse response = client.execute(parameters);
